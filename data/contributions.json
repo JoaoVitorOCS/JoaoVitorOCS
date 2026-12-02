@@ -1,15 +1,15 @@
 {
  "username": "JoaoVitorOCS",
- "generated": "2026-11-30",
- "total": 527,
- "current_streak": 41,
- "longest_streak": 41,
+ "generated": "2026-12-02",
+ "total": 528,
+ "current_streak": 0,
+ "longest_streak": 42,
  "best_day": {
   "date": "2026-10-04",
   "level": 4,
   "count": 44
  },
- "active_days": 99,
+ "active_days": 100,
  "monthly": {
   "2025-11": 7,
   "2025-12": 40,
@@ -23,7 +23,8 @@
   "2026-08": 0,
   "2026-09": 5,
   "2026-10": 227,
-  "2026-11": 109
+  "2026-11": 110,
+  "2026-12": 0
  },
  "days": [
   {
@@ -1853,6 +1854,16 @@
   },
   {
    "date": "2026-11-30",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-01",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-02",
    "level": 0,
    "count": 0
   }
